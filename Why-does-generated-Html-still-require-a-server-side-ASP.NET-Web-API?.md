@@ -1,6 +1,6 @@
-In issue #22 folks were asking why the generated HTML website is not fully static, and is not hostable using say Python.
+In issue [#22](https://github.com/KirillOsenkov/SourceBrowser/issues/22), folks were asking why the generated HTML website is not fully static, and is not hostable using, say, Python.
 
-The short answer is that for large codebases the search index (list of all symbols that you can search for) can be in the millions, and it is not feasible to download a huge list of symbols from the server to search in it statically using JS on the client.
+The short answer is that, for large codebases, the search index (list of all symbols that you can search for) can be in the millions, and it is not feasible to download a huge list of symbols from the server to search in it statically using JS on the client.
 
 The only thing that's on the server in the current architecture is a [list of declarations](http://sourcebrowser.azurewebsites.net/#Microsoft.SourceBrowser.SourceIndexServer/Models/IndexLoader.cs,901622aa75abf138)
 and a few auxiliary data structures (list of all assemblies and all projects).
