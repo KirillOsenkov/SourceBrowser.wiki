@@ -10,7 +10,12 @@ and a few auxiliary data structures (list of all assemblies and all projects).
 But primarily it's a [list of all declared symbols](http://sourcebrowser.azurewebsites.net/#Microsoft.SourceBrowser.SourceIndexServer/Models/IndexLoader.cs,e7decef3080779f5).
 
 Each declared symbol is basically [a type with 5 things](http://sourcebrowser.azurewebsites.net/#Microsoft.SourceBrowser.SourceIndexServer/Models/IndexEntry.cs,671f1c8b3a24aa51):
-Assembly number, glyph (icon), name (what you search for), symbol ID (the hex number used in hyperlinks to it) and the description (usually the full namespace and type and member name).
+
+* Assembly number
+* Glyph (icon)
+* Name (what you search for)
+* Symbol ID (the hex number used in hyperlinks to it)
+* Description (usually the full namespace and type and member name)
 
 You can store this static list on the server as .txt, download it in JavaScript and implement search on the client without even going to the server.
 
