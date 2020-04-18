@@ -2,9 +2,7 @@
 
 An MSBuild .binlog is a detailed binary log of everything that happened during the build. See here for more information: https://msbuildlog.com
 
-A new feature in SourceBrowser is indexing binlogs:
-
-Here's the primary commit
+A new feature in SourceBrowser is indexing binlogs. Here's the primary commit
 https://github.com/KirillOsenkov/SourceBrowser/commit/b79ff9c
 
 Instead of passing an .sln file to HtmlGenerator, you can now pass a .binlog file instead. Instead of loading the solution into MSBuildWorkspace and running a design-time build for each project to populate the Roslyn workspace, it parses the binlog for all Csc task invocations, reads the command line arguments and populates the Roslyn workspace from those.
